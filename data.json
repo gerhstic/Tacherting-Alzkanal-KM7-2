@@ -1,8 +1,8 @@
 {
-  "temperature": 5.75,
-  "vbat": 3.8,
+  "temperature": 5.69,
+  "vbat": 3.83,
   "etemp": 7,
-  "rssi": -78,
+  "rssi": -79,
   "txpwr": -9,
-  "updated": "2026-12-26T01:41:48.027Z"
+  "updated": "2026-12-26T01:56:47.065Z"
 }
